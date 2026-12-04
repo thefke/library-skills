@@ -1,0 +1,22 @@
+{
+  "marketplace": "why-so-curious-library",
+  "plugin": "library-skills",
+  "version": "0.1.0",
+  "owner": "Thomas Hefke",
+  "homepage": "https://why-so-curious.com/library/themen/",
+  "repository": "https://github.com/thefke/library-skills",
+  "skills": [
+    {
+      "name": "hook-playbook",
+      "keywords": "hook, headline, opener, first line, subject line, Reel, Betreffzeile"
+    },
+    {
+      "name": "goldene-regeln-copywriting",
+      "keywords": "copywriting, sales copy, landing page, sales letter, Werbetext, Landingpage"
+    },
+    {
+      "name": "sales-handwerk-closing",
+      "keywords": "sales call, negotiation, objection, closing, pipeline, Verkaufsgespräch, Einwand"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "why-so-curious-library",
+  "description": "Claude-Skills aus der Why-So-Curious-Bibliothek von Thomas Hefke. Jede Regel mit Buch.",
+  "owner": {
+    "name": "Thomas Hefke"
+  },
+  "metadata": {
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "library-skills",
+      "description": "Skills aus der Why-So-Curious-Bibliothek: hook-playbook, goldene-regeln-copywriting, sales-handwerk-closing",
+      "version": "0.1.0",
+      "author": {
+        "name": "Thomas Hefke",
+        "url": "https://why-so-curious.com/library/themen/"
+      },
+      "homepage": "https://why-so-curious.com/library/themen/",
+      "repository": "https://github.com/thefke/library-skills",
+      "license": "CC-BY-4.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./hook-playbook",
+        "./goldene-regeln-copywriting",
+        "./sales-handwerk-closing"
+      ]
+    }
+  ]
+}
