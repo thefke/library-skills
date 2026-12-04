@@ -30,7 +30,7 @@ Aus der Bibliothek von Thomas Hefke, Why So Curious. Jede Regel steht so in eine
 6. Belege mit vielen glaubwürdigen Fakten und Zahlen. Ein langer, belegter Text wirkt stärker. (Ca$hvertising)
 7. Lass den Leser das Produkt vor seinem inneren Auge benutzen. (Ca$hvertising)
 8. Beantworte früh, warum der Leser dir zuhören soll. (How to Write Copy That Sells)
-9. Prüf den Text gegen die 15 Bausteine eines Sales Letters, vom Pre-Head bis zum P.S. (How to Write Copy That Sells)
+9. Prüf den Text gegen die 15 Bausteine eines Sales Letters: Pre-Head, Headline, Deck, Lead, Body, Subheads, Rapport, Bullet Points, Credibility, Testimonials, Value Justification, Risk Reversal, Bonus, Explicit Offer, P.S. (How to Write Copy That Sells)
 10. Schreib dreimal so viele Bullets, wie du brauchst, und wähl dann aus. (How to Write Copy That Sells)
 11. Schreib, was der Leser davon hat. Was du kannst, interessiert ihn nicht. (17 Tips for Great Copywriting)
 12. Schreib erst einen hässlichen ersten Entwurf. Gut wird er beim Überarbeiten. (Everybody Writes)
